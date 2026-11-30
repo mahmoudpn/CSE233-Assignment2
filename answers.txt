@@ -1,0 +1,19 @@
+1. Job of the Linker:
+The linker combines object code files into a single executable file. For example, it connects the hello() function in file1.c with main() in file2.c.
+
+2. Job of the Loader:
+The loader copies the executable file from the disk into main memory (RAM) so it can run, and loads the required shared libraries.
+
+3. Code Explanation:
+
+- process_creation.c:
+Uses fork() to create a child process. If pid is 0, it prints the child PID; if pid is greater than 0, it prints the parent PID.
+
+- file1.c and file2.c:
+file1.c defines the hello() function, and file2.c calls it inside main(). Compiling them together links both files into one executable (output_program).
+
+- simple_program.c:
+Prints a simple text message. We run ldd on its executable to check the shared libraries loaded into memory.
+
+- Makefile:
+Compiles all the C files into executables automatically when running make, and removes the executables when running make clean.
