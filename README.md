@@ -16,3 +16,21 @@ This project contains the C programs, Makefile, screenshots, and answers for Lab
 To compile all programs:
 ```bash
 make
+```
+
+To run the programs:
+```bash
+./process_creation
+./output_program
+./simple_program
+ldd simple_program
+```
+
+To remove executable files:
+```bash
+make clean
+```
+
+## License
+
+[MIT](https://choosealicense.com/licenses/mit/)
